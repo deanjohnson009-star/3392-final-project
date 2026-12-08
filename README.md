@@ -9,6 +9,7 @@ Files
 02_Q3_Q4.ipynb (Ari): data cleaning, age groups, Questions 3 and 4
 
 Research Questions:
+
 Popularity: Which metrics define a popular game, does free vs. paid matter, and which games are the most popular?
 Genres and categories: How do games differ across genres, categories, and genre and category combinations?
 Older vs. newer games: Do older games get more positive or negative reviews, and does that change when adjusted for years since release?
