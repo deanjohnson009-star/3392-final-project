@@ -6,7 +6,6 @@ About:
 We analyzed the Kaggle Steam games dataset (version 110, downloaded November 17, 2026) to find out what makes a game popular. Our analysis covers popularity and free vs. paid games, genres and categories, older vs. newer games, and how reviews, recommendations, playtime and ownership are related.
 Files
 01_clean_Q1_Q2.ipynb (Dean): data cleaning, popularity tiers, Questions 1 and 2
-
 Q3_Q4.ipynb (Ari): data cleaning, age groups, Questions 3 and 4
 
 Research Questions:
